@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Вдаль"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Правило 20·20·20 — каждые 20 минут смотрите 20 секунд на объект в 6 метрах"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выключено"
+            android:textSize="24sp"
+            android:layout_marginTop="32dp"/>
+
+        <Button
+            android:id="@+id/toggleBtn"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Включить"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FFB454"
+            android:textColor="#241505"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Главная кнопка — плитка в шторке: опустите шторку → карандаш («Изменить») → перетащите плитку «Глаза 20·20·20» на панель. Один тап — вкл/выкл.\n\nВ постоянном уведомлении: «Пауза», «+5 мин» и «Выкл». Когда придёт напоминание — не смотрите на экран: прозвучит сигнал начала и конца паузы."
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginTop="28dp"/>
+
+        <Button
+            android:id="@+id/batteryBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Отключить оптимизацию батареи (надёжнее в фоне)"
+            android:textSize="13sp"
+            android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</ScrollView>
